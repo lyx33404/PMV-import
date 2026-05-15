@@ -1,0 +1,36 @@
+# Python cache and local runtime files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+*.env
+.env.*
+
+# PyInstaller build outputs
+build/
+dist/
+*.manifest
+*.log
+
+# Local application data and generated exports
+data/
+exports/
+*.xlsx~
+~$*.docx
+~$*.xlsx
+
+# Browser/editor/system noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak

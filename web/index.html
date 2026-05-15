@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PMV多中心随访数据录入软件</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>PMV多中心随访数据录入软件</h1>
+      </div>
+      <div class="status">
+        <span id="current-record">当前记录：未选择</span>
+        <span id="save-state">待加载</span>
+      </div>
+    </header>
+
+    <main class="shell">
+      <aside class="sidebar">
+        <section class="side-band">
+          <h2>随访记录</h2>
+          <p id="record-count">本地记录 0 条</p>
+        </section>
+        <input id="search" class="search" type="search" placeholder="搜索编号、姓名、中心" />
+        <div id="record-list" class="record-list"></div>
+        <div class="side-actions">
+          <button id="new-btn" class="btn ghost" type="button">新建记录</button>
+          <button id="save-btn" class="btn primary" type="button">保存记录</button>
+          <button id="export-current-btn" class="btn accent" type="button">导出当前 Excel</button>
+          <button id="export-all-btn" class="btn" type="button">导出全部 Excel</button>
+        </div>
+      </aside>
+
+      <section class="workspace">
+        <nav id="tabs" class="tabs" aria-label="表单分页"></nav>
+        <form id="form" class="form-area"></form>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js?v=20260512-2"></script>
+  </body>
+</html>
